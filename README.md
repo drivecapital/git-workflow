@@ -134,6 +134,7 @@ We try to resolve pull request discussion threads before merging.
 If you address a comment with a code change, reply with a comment including the commit hash so the reviewer can go directly there. For example, "Fixed in a1b2c3."
 Unless the reviewer left an approval or otherwise indicated that no further review is needed, leave the thread unresolved, and request another review.
 The reviewer who started the discussion should resolve the thread once they're satisfied with the resolution.
+For feedback with one obvious resolution like typos or small changes, it's usually safe send the reviewer a quick Slack message asking if it's okay to resolve the simple threads so their re-review can focus on the more substantial changes.
 
 ## Core Concepts
 
